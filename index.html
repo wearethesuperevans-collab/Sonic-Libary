@@ -13,7 +13,7 @@ h1{font-size:1.25rem;margin:0 0 8px}.note{color:#9eb2ca;font-size:.9rem;line-hei
 textarea,select{width:100%;border:1px solid #315577;border-radius:14px;background:#040c18;color:white;padding:14px;font:inherit;outline:none}textarea{min-height:145px;resize:vertical}textarea:focus,select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #54d9ff20}
 .controls{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.control{background:#07111f;border:1px solid #1e3b5a;padding:13px;border-radius:12px}.control.full{grid-column:1/-1}label{display:flex;justify-content:space-between;color:#b9cee4;font-size:.85rem;margin-bottom:8px}input[type=range]{width:100%;accent-color:var(--cyan)}
 .buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.btn{border:0;border-radius:999px;padding:13px 20px;font-weight:800;font-size:.95rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}.primary{background:linear-gradient(100deg,#0874e9,#20c5ff);color:#001326;box-shadow:0 6px 20px #078bff44}.secondary{background:#142b46;color:#dcecff;border:1px solid #315577}.btn:disabled{opacity:.45;cursor:not-allowed}
-.status{min-height:24px;color:#8edfff;font-size:.85rem;margin-top:16px}.foot{margin-top:18px;color:#7892ae;font-size:.78rem;line-height:1.55;text-align:center}.pill{display:inline-block;color:#75dfff;border:1px solid #24628c;border-radius:999px;padding:4px 9px;font-size:.68rem;letter-spacing:.08em;margin-bottom:12px}.section{margin-top:22px;padding-top:20px;border-top:1px solid #24435f}.hint{color:#9eb2ca;font-size:.82rem;line-height:1.5}.recording{color:#ff9c9c}
+.status{min-height:24px;color:#8edfff;font-size:.85rem;margin-top:16px}.foot{margin-top:18px;color:#7892ae;font-size:.78rem;line-height:1.55;text-align:center}.pill{display:inline-block;color:#75dfff;border:1px solid #24628c;border-radius:999px;padding:4px 9px;font-size:.68rem;letter-spacing:.08em;margin-bottom:12px}.section{margin-top:22px;padding-top:20px;border-top:1px solid #24435f}.hint{color:#9eb2ca;font-size:.82rem;line-height:1.5}.recording{color:#ff9c9c}.embed-wrap{overflow:hidden;border:1px solid #2a6ba2;border-radius:15px;background:#07111f}.embed-frame{display:block;width:100%;height:860px;border:0;background:#fff}.embed-fallback{margin-top:12px}
 @media(max-width:520px){.controls{grid-template-columns:1fr}.control.full{grid-column:auto}.btn{flex:1}}
 </style>
 </head>
@@ -21,7 +21,16 @@ textarea,select{width:100%;border:1px solid #315577;border-radius:14px;backgroun
 <main>
 <header class="top"><div class="logo">SONIC <span>STUDIO</span></div><div class="sub">Text-to-voice playground</div></header>
 <section class="panel">
-<div class="pill">BUILT-IN VOICE LAB</div>
+<div class="pill">SONIC VOICE ONLINE</div>
+<h1>Sonic voice generator</h1>
+<p class="note">The Sonic text-to-speech tool is loaded below inside Sonic Studio. Type your line there, generate it, then use its download option. This is a fan-made AI voice, not an official SEGA voice.</p>
+<div class="embed-wrap">
+<iframe class="embed-frame" src="https://voicechange.io/voice-changer-for-sonic" title="Sonic fan-made AI text-to-speech generator" allow="clipboard-write" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<p class="hint">If the embedded tool is blocked or stays blank, the provider may not allow other sites to display it. You can open the same generator directly:</p>
+<div class="buttons embed-fallback"><a class="btn primary" href="https://voicechange.io/voice-changer-for-sonic" target="_blank" rel="noopener noreferrer">Open Sonic generator ↗</a></div>
+<div class="section">
+<div class="pill">BUILT-IN DEVICE VOICE</div>
 <h1>Make a speedster say something</h1>
 <p class="note">Type a line and choose an English voice installed on your device. Tune the speed and pitch for an original, energetic cartoon-speedster sound.</p>
 <textarea id="text" maxlength="600" placeholder="Type something to say...">Gotta go fast!</textarea>
