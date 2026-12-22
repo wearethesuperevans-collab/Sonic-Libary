@@ -5,110 +5,75 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sonic Voice Studio</title>
 <style>
-:root{color-scheme:dark;--blue:#168cff;--cyan:#54d9ff;--bg:#050914}
+:root{color-scheme:dark;--blue:#168cff;--cyan:#54d9ff}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#f4f8ff;background:radial-gradient(ellipse at 50% -20%,#164b87 0,transparent 55%),linear-gradient(150deg,#050914,#08182d 60%,#030711);display:grid;place-items:center;padding:22px}
 main{width:min(760px,100%)}.top{text-align:center;margin-bottom:24px}.logo{font-size:clamp(2.5rem,9vw,5rem);font-weight:1000;font-style:italic;letter-spacing:-.08em;color:#fff;text-shadow:3px 4px 0 #0751a5,0 0 25px #168cff}.logo span{color:var(--cyan)}.sub{color:#9eb9d8;letter-spacing:.18em;text-transform:uppercase;font-size:.75rem}
 .panel{background:linear-gradient(145deg,#10233cdd,#081323f5);border:1px solid #2a6ba2;border-radius:22px;padding:clamp(18px,4vw,30px);box-shadow:0 20px 70px #0009,0 0 35px #087bdb22}
 h1{font-size:1.25rem;margin:0 0 8px}.note{color:#9eb2ca;font-size:.9rem;line-height:1.5;margin:0 0 20px}
-textarea,select{width:100%;border:1px solid #315577;border-radius:14px;background:#040c18;color:white;padding:14px;font:inherit;outline:none}textarea{min-height:145px;resize:vertical}textarea:focus,select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #54d9ff20}
+textarea,select{width:100%;border:1px solid #315577;border-radius:14px;background:#040c18;color:white;padding:14px;font:inherit;outline:none}textarea{min-height:155px;resize:vertical}textarea:focus,select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #54d9ff20}
 .controls{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.control{background:#07111f;border:1px solid #1e3b5a;padding:13px;border-radius:12px}.control.full{grid-column:1/-1}label{display:flex;justify-content:space-between;color:#b9cee4;font-size:.85rem;margin-bottom:8px}input[type=range]{width:100%;accent-color:var(--cyan)}
 .buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.btn{border:0;border-radius:999px;padding:13px 20px;font-weight:800;font-size:.95rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}.primary{background:linear-gradient(100deg,#0874e9,#20c5ff);color:#001326;box-shadow:0 6px 20px #078bff44}.secondary{background:#142b46;color:#dcecff;border:1px solid #315577}.btn:disabled{opacity:.45;cursor:not-allowed}
-.status{min-height:24px;color:#8edfff;font-size:.85rem;margin-top:16px}.foot{margin-top:18px;color:#7892ae;font-size:.78rem;line-height:1.55;text-align:center}.pill{display:inline-block;color:#75dfff;border:1px solid #24628c;border-radius:999px;padding:4px 9px;font-size:.68rem;letter-spacing:.08em;margin-bottom:12px}.section{margin-top:22px;padding-top:20px;border-top:1px solid #24435f}.hint{color:#9eb2ca;font-size:.82rem;line-height:1.5}.recording{color:#ff9c9c}.embed-wrap{overflow:hidden;border:1px solid #2a6ba2;border-radius:15px;background:#07111f}.embed-frame{display:block;width:100%;height:860px;border:0;background:#fff}.embed-fallback{margin-top:12px}
+.status{min-height:24px;color:#8edfff;font-size:.85rem;margin-top:16px}.foot{margin-top:18px;color:#7892ae;font-size:.78rem;line-height:1.55;text-align:center}.pill{display:inline-block;color:#75dfff;border:1px solid #24628c;border-radius:999px;padding:4px 9px;font-size:.68rem;letter-spacing:.08em;margin-bottom:12px}.hint{color:#9eb2ca;font-size:.82rem;line-height:1.5}.audio-wrap{margin-top:18px;padding:14px;background:#07111f;border:1px solid #1e3b5a;border-radius:13px}.audio-wrap audio{width:100%}.tiny{font-size:.72rem;color:#7892ae}
 @media(max-width:520px){.controls{grid-template-columns:1fr}.control.full{grid-column:auto}.btn{flex:1}}
 </style>
 </head>
 <body>
 <main>
-<header class="top"><div class="logo">SONIC <span>STUDIO</span></div><div class="sub">Text-to-voice playground</div></header>
+<header class="top"><div class="logo">SONIC <span>STUDIO</span></div><div class="sub">Free text-to-voice lab</div></header>
 <section class="panel">
-<div class="pill">SONIC VOICE ONLINE</div>
-<h1>Sonic voice generator</h1>
-<p class="note">The Sonic text-to-speech tool is loaded below inside Sonic Studio. Type your line there, generate it, then use its download option. This is a fan-made AI voice, not an official SEGA voice.</p>
-<div class="embed-wrap">
-<iframe class="embed-frame" src="https://voicechange.io/voice-changer-for-sonic" title="Sonic fan-made AI text-to-speech generator" allow="clipboard-write" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-</div>
-<p class="hint">If the embedded tool is blocked or stays blank, the provider may not allow other sites to display it. You can open the same generator directly:</p>
-<div class="buttons embed-fallback"><a class="btn primary" href="https://voicechange.io/voice-changer-for-sonic" target="_blank" rel="noopener noreferrer">Open Sonic generator ↗</a></div>
-<div class="section">
-<div class="pill">BUILT-IN DEVICE VOICE</div>
-<h1>Make a speedster say something</h1>
-<p class="note">Type a line and choose an English voice installed on your device. Tune the speed and pitch for an original, energetic cartoon-speedster sound.</p>
-<textarea id="text" maxlength="600" placeholder="Type something to say...">Gotta go fast!</textarea>
+<div class="pill">FREE • NO CREDITS • NO ACCOUNT</div>
+<h1>Make your own speedster voice</h1>
+<p class="note">Type a line, generate an original energetic electronic voice, listen, and download the WAV file. The synthesizer runs in your browser; it does not call a paid voice service.</p>
+<textarea id="text" maxlength="700" placeholder="Type something to say...">Gotta go fast!</textarea>
 <div class="controls">
-<div class="control full"><label for="voice">Device voice</label><select id="voice"><option value="">Loading available voices…</option></select></div>
-<div class="control"><label for="rate">Speed <output id="rateOut">1.12×</output></label><input id="rate" type="range" min=".65" max="1.6" value="1.12" step=".05"></div>
-<div class="control"><label for="pitch">Pitch <output id="pitchOut">1.25</output></label><input id="pitch" type="range" min=".6" max="1.8" value="1.25" step=".05"></div>
+<div class="control"><label for="speed">Speaking speed <output id="speedOut">205 WPM</output></label><input id="speed" type="range" min="130" max="260" value="205" step="5"></div>
+<div class="control"><label for="pitch">Voice pitch <output id="pitchOut">68</output></label><input id="pitch" type="range" min="35" max="85" value="68" step="1"></div>
+<div class="control full"><label for="style">Voice character</label><select id="style"><option value="m2">Bright and energetic</option><option value="m1">Deeper and punchier</option><option value="m3">Light and playful</option><option value="f2">Higher and lively</option></select></div>
 </div>
 <div class="buttons">
-<button class="btn primary" id="play">▶ Speak</button>
-<button class="btn secondary" id="pause">Ⅱ Pause</button>
+<button class="btn primary" id="generate" disabled>⚡ Generate voice</button>
 <button class="btn secondary" id="stop">■ Stop</button>
 </div>
-<div class="section">
-<h1>Save your spoken audio</h1>
-<p class="hint">On browsers that support tab-audio capture, you can record the speech preview and save it as a WebM audio file. When prompted, share this tab and enable its audio. This feature may not be available on iPhone or iPad browsers.</p>
-<div class="buttons">
-<button class="btn primary" id="record">● Record tab audio</button>
-<button class="btn secondary" id="finish" disabled>■ Finish &amp; download</button>
+<div class="status" id="status" role="status" aria-live="polite">Loading the free voice engine…</div>
+<div class="audio-wrap" id="audioWrap" hidden>
+<audio id="player" controls></audio>
+<div class="buttons"><a class="btn primary" id="download" download="sonic-studio-voice.wav">↓ Download WAV</a></div>
 </div>
-<div class="status" id="recordStatus" aria-live="polite">Recording is not started.</div>
-</div>
-<div class="status" id="status" role="status" aria-live="polite">Ready. Pick a voice and press Speak.</div>
 </section>
-<p class="foot">This uses your device's built-in speech voices, not Sonic's official game voice or an imitation of a voice actor. No account, paid API, or external voice website is used. The voice options depend on your browser and device.</p>
+<p class="foot">This is an original synthetic voice, not Sonic's official game voice and not an imitation of a voice actor. The open-source eSpeak/meSpeak engine runs locally in your browser after its files load. First use requires an internet connection. <a href="https://www.masswerk.at/mespeak/" target="_blank" rel="noopener noreferrer">Engine details and license</a>.</p>
 </main>
+<script src="https://www.masswerk.at/mespeak/mespeak.js"></script>
 <script>
-const textBox=document.getElementById('text'),rate=document.getElementById('rate'),pitch=document.getElementById('pitch'),voiceSelect=document.getElementById('voice'),statusBox=document.getElementById('status'),recordStatus=document.getElementById('recordStatus');
-let availableVoices=[],recorder=null,recordedChunks=[],captureStream=null;
-function sync(){document.getElementById('rateOut').textContent=Number(rate.value).toFixed(2)+'×';document.getElementById('pitchOut').textContent=Number(pitch.value).toFixed(2)}
-rate.addEventListener('input',sync);pitch.addEventListener('input',sync);sync();
-function loadVoices(){
- if(!('speechSynthesis'in window)){voiceSelect.innerHTML='<option>Speech synthesis is not supported here</option>';return}
- const old=voiceSelect.value;availableVoices=speechSynthesis.getVoices();
- voiceSelect.innerHTML='';
- const english=availableVoices.filter(v=>/^en([-_]|$)/i.test(v.lang));
- const list=english.length?english:availableVoices;
- if(!list.length){voiceSelect.innerHTML='<option value="">No device voices found yet</option>';return}
- list.forEach(v=>{const o=document.createElement('option');o.value=availableVoices.indexOf(v);o.textContent=v.name+' ('+v.lang+')';voiceSelect.appendChild(o)});
- if(old && [...voiceSelect.options].some(o=>o.value===old))voiceSelect.value=old;
+const textBox=document.getElementById('text'),speed=document.getElementById('speed'),pitch=document.getElementById('pitch'),styleSelect=document.getElementById('style'),statusBox=document.getElementById('status'),generateButton=document.getElementById('generate'),player=document.getElementById('player'),audioWrap=document.getElementById('audioWrap'),download=document.getElementById('download');
+let engineReady=false,currentUrl=null;
+function sync(){document.getElementById('speedOut').textContent=speed.value+' WPM';document.getElementById('pitchOut').textContent=pitch.value}
+speed.addEventListener('input',sync);pitch.addEventListener('input',sync);sync();
+function loadVoice(){
+ if(!window.meSpeak){statusBox.textContent='The voice engine did not load. Check your internet connection and reload this page.';return}
+ meSpeak.loadVoice('en/en-us',function(ok,reason){
+  if(ok){engineReady=true;generateButton.disabled=false;statusBox.textContent='Ready! Type a line and generate your voice.'}
+  else statusBox.textContent='Could not load the English voice: '+reason+'. Reload and try again.';
+ });
 }
-function stopSpeech(){if('speechSynthesis'in window)speechSynthesis.cancel()}
-function speak(){
+function generate(){
  const value=textBox.value.trim();if(!value){statusBox.textContent='Type something first.';return}
- if(!('speechSynthesis'in window)){statusBox.textContent='Speech preview is not supported in this browser.';return}
- stopSpeech();const u=new SpeechSynthesisUtterance(value);u.rate=Number(rate.value);u.pitch=Number(pitch.value);
- const chosen=availableVoices[Number(voiceSelect.value)];if(chosen)u.voice=chosen;
- u.onstart=()=>statusBox.textContent='Speaking…';u.onend=()=>statusBox.textContent='Finished.';u.onerror=()=>statusBox.textContent='Could not play this voice. Try another device voice.';speechSynthesis.speak(u);
+ if(!engineReady){statusBox.textContent='The voice engine is still loading.';return}
+ generateButton.disabled=true;statusBox.textContent='Generating your WAV audio…';
+ const options={rawdata:true,speed:Number(speed.value),pitch:Number(pitch.value),amplitude:100,variant:styleSelect.value};
+ meSpeak.speak(value,options,function(ok,id,bytes){
+  generateButton.disabled=false;
+  if(!ok||!bytes){statusBox.textContent='Could not generate audio. Try a shorter line.';return}
+  const blob=new Blob([bytes],{type:'audio/wav'});
+  if(currentUrl)URL.revokeObjectURL(currentUrl);
+  currentUrl=URL.createObjectURL(blob);player.src=currentUrl;download.href=currentUrl;
+  audioWrap.hidden=false;statusBox.textContent='Your voice is ready. Listen or download the WAV file.';
+ });
 }
-document.getElementById('play').addEventListener('click',speak);
-document.getElementById('pause').addEventListener('click',()=>{if(!('speechSynthesis'in window))return;if(speechSynthesis.speaking){speechSynthesis.pause();statusBox.textContent='Paused.'}});
-document.getElementById('stop').addEventListener('click',()=>{stopSpeech();statusBox.textContent='Stopped.'});
-async function startRecording(){
- if(!navigator.mediaDevices?.getDisplayMedia||!window.MediaRecorder){recordStatus.textContent='Tab-audio recording is not supported by this browser or device.';return}
- try{
-  captureStream=await navigator.mediaDevices.getDisplayMedia({video:true,audio:true});
-  const audioTracks=captureStream.getAudioTracks();
-  if(!audioTracks.length){captureStream.getTracks().forEach(t=>t.stop());captureStream=null;recordStatus.textContent='No tab audio was shared. Try again and enable the tab-audio option.';return}
-  const audioOnly=new MediaStream(audioTracks);recordedChunks=[];
-  const mime=MediaRecorder.isTypeSupported('audio/webm;codecs=opus')?'audio/webm;codecs=opus':'audio/webm';
-  recorder=new MediaRecorder(audioOnly,{mimeType:mime});
-  recorder.ondataavailable=e=>{if(e.data.size)recordedChunks.push(e.data)};
-  recorder.onstop=()=>{
-   const blob=new Blob(recordedChunks,{type:recorder.mimeType||'audio/webm'});const url=URL.createObjectURL(blob);
-   const a=document.createElement('a');a.href=url;a.download='sonic-studio-voice.webm';document.body.appendChild(a);a.click();a.remove();
-   setTimeout(()=>URL.revokeObjectURL(url),1500);
-   if(captureStream)captureStream.getTracks().forEach(t=>t.stop());captureStream=null;
-   recordStatus.textContent='Recording downloaded as sonic-studio-voice.webm.';
-   document.getElementById('record').disabled=false;document.getElementById('finish').disabled=true;
-  };
-  recorder.start();document.getElementById('record').disabled=true;document.getElementById('finish').disabled=false;
-  recordStatus.innerHTML='<span class="recording">● Recording tab audio. Press Speak, then Finish &amp; download.</span>';
-  captureStream.getVideoTracks().forEach(t=>t.addEventListener('ended',()=>{if(recorder&&recorder.state==='recording')recorder.stop()}));
- }catch(e){recordStatus.textContent=e.name==='NotAllowedError'?'Screen/tab sharing was cancelled. No recording was made.':'Could not start recording on this browser.'}
-}
-document.getElementById('record').addEventListener('click',startRecording);
-document.getElementById('finish').addEventListener('click',()=>{if(recorder&&recorder.state==='recording')recorder.stop()});
-if('speechSynthesis'in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
+generateButton.addEventListener('click',generate);
+document.getElementById('stop').addEventListener('click',()=>{if(window.meSpeak)meSpeak.stop();player.pause();statusBox.textContent='Playback stopped.'});
+if(window.meSpeak)loadVoice();
+else document.querySelector('script[src*="mespeak.js"]').addEventListener('load',loadVoice);
+document.querySelector('script[src*="mespeak.js"]').addEventListener('error',()=>statusBox.textContent='Could not load the free voice engine. Check your connection and reload.');
 </script>
 </body>
 </html>
